@@ -8,6 +8,8 @@ For now, this is where you'll find the features of our game demo (in no particul
 - Camera movement by keyboard/mouse (scale, translate, rotate)
 - Pretty tidy class structure (as of the time of writing; our deadline is kinda far and we're chilling for now)
 
+___
+
 We'd like to add the following features by the end of the deadline:
 - A level map
 - Oreo Movement
